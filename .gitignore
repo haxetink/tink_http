@@ -1,7 +1,4 @@
 bin/*
-!bin/js/
-bin/js/*
-!bin/js/run.js
 node_modules
 *.hxproj
 .httpbin-certs/
